@@ -255,6 +255,7 @@
 
   /* ---------------- التحليل ---------------- */
   function analyze(x) {
+    state.durationS = x.length / SR;
     $('resultCard').classList.add('hidden');
     $('saveCard').classList.add('hidden');
     $('recState').textContent = 'بيحلّل الصوت…';
